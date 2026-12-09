@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/profile-banner.svg" alt="Zameer Khan — Engineering Student, AI and Software Development" width="100%"></p>
+<p align="center"><img src="assets/profile-banner-v3.svg" alt="Zameer Khan — Engineering Student, AI and Software Development" width="100%"></p>
 
 ## About me
 
