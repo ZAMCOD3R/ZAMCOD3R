@@ -1,44 +1,68 @@
-<h1 align="center">Zameer Khan</h1>
-<p align="center"><strong>Engineering Student · AI & Software Development</strong></p>
-<p align="center">Building Ideas. Engineering Solutions.</p>
-<p align="center"><a href="https://github.com/ZAMCOD3R">@ZAMCOD3R</a> · India</p>
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Zameer Khan — Engineering Student, AI and Software Development" width="100%">
+</p>
 
----
+## About me
 
-## 01 / About
+I'm an engineering student exploring AI-powered applications, software development and intelligent automation. I enjoy turning ideas into practical software, building prototypes and improving them through testing.
 
-I'm an engineering student exploring artificial intelligence, software development and intelligent automation. I enjoy turning ideas into practical applications, experimenting with emerging technologies and improving the systems I build.
+## Technology & tools
 
-## 02 / Technical interests
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Gemini-2856C7?style=flat-square" alt="Gemini">
+  <img src="https://img.shields.io/badge/OpenAI-17252A?style=flat-square" alt="OpenAI">
+  <img src="https://img.shields.io/badge/Groq-C94A24?style=flat-square" alt="Groq">
+</p>
 
-| Artificial Intelligence | Software Engineering |
-| --- | --- |
-| Generative AI and multimodal applications | Full-stack application development |
-| AI provider and API integration | Application architecture and testing |
-| Voice interfaces and automation | Game development and interactive experiences |
+Technologies I'm exploring through practical projects.
 
-**Tools and technologies I'm exploring:** Python, JavaScript, TypeScript, React, Git, Gemini, OpenAI and Groq.
+## Project portfolio
 
-## 03 / Project portfolio
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>AI Comic Builder</h3>
+AI-assisted comic creation and generative workflows.
+<br><br><sub>GENERATIVE AI · CREATIVE TOOLS</sub>
+</td>
+<td width="50%" valign="top">
+<h3>TeluguPath</h3>
+Telugu language and voice experiences.
+<br><br><sub>LANGUAGE AI · VOICE TECHNOLOGY</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>AI Voice Assistant</h3>
+Voice-based interaction and intelligent automation.
+<br><br><sub>PYTHON · AUTOMATION</sub>
+</td>
+<td width="50%" valign="top">
+<h3>Areas of exploration</h3>
+Interactive experiences, game development and full-stack applications.
+<br><br><sub>SOFTWARE ENGINEERING</sub>
+</td>
+</tr>
+</table>
 
-The following projects are part of my development portfolio. Public repositories and verified demos will be linked as they become available.
+Public project repositories and verified demos will be linked here as they become available.
 
-| Project | Focus |
-| --- | --- |
-| AI Comic Builder | AI-assisted comic creation and generative workflows |
-| TeluguPath | Telugu language and voice experiences |
-| AI Voice Assistant | Voice-based interaction and intelligent automation |
+## Engineering approach
 
-## 04 / Engineering approach
+**Understand → Design → Build → Test → Improve**
 
-- Understand the problem before choosing the technology.
-- Build usable prototypes and improve them through testing.
-- Keep documentation clear, credentials secure and limitations transparent.
-- Learn continuously through practical development.
+I value clear architecture, usable interfaces, secure credentials, reproducible setup and honest documentation.
 
-## 05 / Connect
+## Connect
 
-[GitHub profile](https://github.com/ZAMCOD3R)
+[GitHub · @ZAMCOD3R](https://github.com/ZAMCOD3R)
 
 Open to learning, collaboration and engineering opportunities.
 
